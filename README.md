@@ -85,20 +85,6 @@ Combining multiple datasets improves model generalization across different speak
 
 ---
 
-##  Project Structure
-
-```
-Speech-Emotion-Recognition/
-│
-├── ChatSER.ipynb
-├── datasets/
-├── features/
-├── metadata/
-├── model_checkpoints/
-├── README.md
-└── requirements.txt
-```
-
 ---
 
 ##  Workflow
